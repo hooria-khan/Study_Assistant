@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.0
+pypdf>=4.0
+sentence-transformers>=2.7
+faiss-cpu>=1.8
+torch>=2.2
+transformers>=4.40
+accelerate>=0.30
+langchain-core>=0.2
+langchain-text-splitters>=0.2
+streamlit>=1.35

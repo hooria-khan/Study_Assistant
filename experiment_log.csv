@@ -1,0 +1,6 @@
+experiment_id,date,configuration,input_document,test,expected_observation,actual_observation,status,notes
+EXP-001,Not yet run,Default Qwen2.5-1.5B-Instruct,User PDF,PDF ingestion and indexing,A positive chunk count and FAISS index,Pending,NOT RUN,Fill after a real execution
+EXP-002,Not yet run,Default model,User PDF,RAG question answering,Answer includes relevant content and source/page references,Pending,NOT RUN,Do not report invented metrics
+EXP-003,Not yet run,Default model,User PDF,Summary generation,"Summary, key definitions and exam topics are produced",Pending,NOT RUN,
+EXP-004,Not yet run,Default model,User PDF,Quiz and evaluator,Questions generated and answers scored with feedback,Pending,NOT RUN,
+EXP-005,Not yet run,Quick mode,User PDF,Launch and core workflow,App launches using smaller LLM,Pending,NOT RUN,
